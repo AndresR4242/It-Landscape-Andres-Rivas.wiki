@@ -8,3 +8,10 @@ Stel je voor: jij werkt op een Mac (die gebaseerd is op Linux) en je collega wer
 Zonder Docker zouden jullie elke keer alle software en instellingen handmatig opnieuw moeten installeren wanneer jullie het project openen. Dat kost veel tijd en is foutgevoelig.
 
 Met Docker hoef je alleen maar één commando uit te voeren, bijvoorbeeld:
+
+Photo van de commando !!!!!
+
+En binnen enkele minuten werkt het project op elke computer hetzelfde — zonder installatieproblemen.
+
+Maar voordat we meer commandos leren , we gaan onze docker desktop installeren, zonder dat kunnen we niks doen. 
+
