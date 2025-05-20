@@ -109,3 +109,5 @@ Nu de container draait, kunnen we in onze browser naar http://localhost:8080/ ga
 ![Screenshot 2025-05-21 at 01 00 14](https://github.com/user-attachments/assets/b8d90c1e-139e-4f83-95f4-3d64e29c393c)
 
 
+
+
