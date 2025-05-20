@@ -50,4 +50,62 @@ Dat doe je met behulp van een Dockerfile — ook een belangrijk concept binnen D
 
 Laten we nu kijken naar de twee verschillende manieren.
 
-Bij deze voorbeeld gaan we de Image van nginx van Docker Hub gebruiken. 
+## Voorbeeld 1: Nginx Image gebruiken van Docker Hub
+
+### Stap 1: Download de image (pull)
+We halen eerst de Nginx image van Docker Hub naar onze lokale machine met het commando:
+
+**docker pull nginx**
+
+![Screenshot 2025-05-21 at 00 29 47](https://github.com/user-attachments/assets/e3fcc64b-6f4a-41bb-af64-750ac32bb94f)
+
+
+### Stap 2: Start de container met een poort en een naam
+
+**docker run -d -p 8080:80 --name mijn-nginx1 nginx**
+
+Hiermee geven we de container de naam mijn-nginx en koppelen we poort 80 van de container aan poort 8080 van onze computer.
+ 
+![Screenshot 2025-05-21 at 00 30 38](https://github.com/user-attachments/assets/c160ca66-3848-4994-97ca-a17628611bc0)
+
+### Stap 3: Toegang tot de webserver
+Nu de container draait, kunnen we in onze browser naar http://localhost:8080/ gaan en zien we de standaard Nginx startpagina.
+
+![Screenshot 2025-05-21 at 00 31 00](https://github.com/user-attachments/assets/f4bf75af-fe66-45c4-a8a4-9245f231dc45)
+
+## Voorbeeld 2: Nginx Image gebruiken maar we gaan dat zelfde maken uit ons dockerfile.
+
+### Stap 1: Maak een lege folder 
+
+<img width="270" alt="Screenshot 2025-05-21 at 00 46 55" src="https://github.com/user-attachments/assets/f0a44fda-f264-46ff-b961-00a560254aec" />
+
+
+### Stap 2: Open Visual studio code en maak een nieuwe file binnen de folder.
+
+![Screenshot 2025-05-21 at 00 47 17](https://github.com/user-attachments/assets/b2208681-711c-4c50-8ab7-3832f2125c32)
+
+### Stap 3: We gaan een envoudige configuratie van een nginx image doen , maar we kunnen meerdere dingen doen.
+
+![Screenshot 2025-05-21 at 00 47 34](https://github.com/user-attachments/assets/48682649-4e4d-459c-9793-514d1321e6e8)
+
+### Stap 4: We gaan naar de terminal van dezelfde folder en voeren we die command uit om de image te maken:
+
+**docker build -t mijn-nginx-image . **
+
+
+![Screenshot 2025-05-21 at 00 48 33](https://github.com/user-attachments/assets/e4d03496-9d7f-4941-ad8a-0db6bfeba036)
+
+### Stap 5: Als onze nieuwe image gemaakt is , gaan we die late werken en de container opstarten met die command:
+
+**docker run -d -p 8080:80 --name mijn-nginx-container mijn-nginx-image **
+
+**Let op **
+
+Als je andere conteiner aan het draaien is in dezelfde port 8080 , het gaat niet werken. je kan jouw port nummer veranderen of wel jouw andere container stoppen.
+
+### Stap 6: Toegang tot de webserver
+Nu de container draait, kunnen we in onze browser naar http://localhost:8080/ gaan en zien we de standaard Nginx startpagina.
+
+![Screenshot 2025-05-21 at 01 00 14](https://github.com/user-attachments/assets/b8d90c1e-139e-4f83-95f4-3d64e29c393c)
+
+
