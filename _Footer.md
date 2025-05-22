@@ -110,4 +110,55 @@ Nu de container draait, kunnen we in onze browser naar http://localhost:8080/ ga
 
 
 
+# Wat is a container ? 
 
+We hebben al gezien wat een Docker image is en hoe we een image kunnen maken via een Dockerfile. Nu gaan we kijken wat een container precies is en wat zijn functie is.
+
+Een container is een soort actieve versie van een image.
+
+Wanneer je een image draait, maakt Docker er een container van. De container bevat alles wat nodig is om jouw applicatie te laten werken — code, instellingen, afhankelijkheden, etc.
+
+Je kunt het vergelijken met koken:
+
+* De image is het recept (alle instructies).
+* De container is het bord eten dat je uiteindelijk serveert: klaar om te gebruiken.
+
+## Wat doet een container?
+
+* Voert de instructies van de image uit.
+* Zorgt dat de applicatie werkt in een afgesloten omgeving.
+* Kan gestart, gestopt of verwijderd worden.
+
+Zonder container blijft de image alleen een sjabloon. De container maakt de image “levend”. 
+
+Kortom zijn containers dus even belangrijk als images. zonder container werkt er niets.
+
+## ✅Images.
+## ✅Containers.
+## ✅Dockerfile.
+
+
+# Dockercompose 
+
+Tot nu toe hebben we geleerd wat images, containers en de Dockerfile zijn. Maar wat als je meerdere images nodig hebt voor één project?
+
+Dat is waar Docker Compose van pas komt.
+
+## 🔍 Wat is Docker Compose?
+Docker Compose is een tool waarmee je meerdere containers (gebaseerd op verschillende images) samen kunt opstarten en beheren via één enkel configuratiebestand: docker-compose.yml.
+
+## 🛠️ Waarom gebruiken we Docker Compose?
+
+Sommige applicaties bestaan uit meerdere onderdelen. Denk aan:
+
+een backend-server (bijvoorbeeld: Node.js)
+een database (bijvoorbeeld: MongoDB of MySQL)
+een frontend (bijvoorbeeld: React)
+In plaats van al deze containers één voor één te starten met docker run, kun je met Docker Compose alles tegelijk opstarten met één simpel commando: **docker-compose up
+**
+
+
+## 🧠 Kort samengevat:
+Docker Compose = 1 tool om meerdere containers (services) tegelijk te beheren.
+
+## Voorbeeld van implementatie van docker compose :
