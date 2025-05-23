@@ -162,3 +162,46 @@ In plaats van al deze containers één voor één te starten met docker run, kun
 Docker Compose = 1 tool om meerdere containers (services) tegelijk te beheren.
 
 ## Voorbeeld van implementatie van docker compose :
+
+
+## 1 Stap : Maak een folder aan 
+
+<img width="287" alt="Screenshot 2025-05-23 at 18 41 29" src="https://github.com/user-attachments/assets/25b767a8-8a67-4a3e-805e-ef5e2cccebfd" />
+
+
+## 2 Stap : Maak een docker-compose.yml file in visual studio code 
+
+Dit bestand is waar we straks onze services (zoals WordPress en MySQL) zullen definiëren.
+
+<img width="661" alt="Screenshot 2025-05-23 at 18 42 24" src="https://github.com/user-attachments/assets/8860ef01-10ba-4369-8043-459525088365" />
+
+## 3 Stap : Hier gebeurt de magie.
+
+In dit bestand gaan we onze Docker Compose configureren en de benodigde images toevoegen zodat ons project kan draaien.
+
+### We definiëren eerst onze WordPress-service: 
+
+<img width="481" alt="Screenshot 2025-05-23 at 18 48 06" src="https://github.com/user-attachments/assets/004927d8-ac58-4772-bbc3-9ed45ec66aaa" />
+
+Hier gebruiken we de officiële WordPress-image van Docker Hub.
+We stellen de nodige omgevingsvariabelen in zodat WordPress verbinding kan maken met de database.
+
+
+Vervolgens definiëren we onze database
+
+<img width="477" alt="Screenshot 2025-05-23 at 18 47 51" src="https://github.com/user-attachments/assets/b9c3c28b-b06f-41f0-95a1-4e1445f43280" />
+
+We gebruiken hier de MySQL 8.0-image.
+We geven het root-wachtwoord op en de naam van de database die WordPress zal gebruiken.
+
+
+Klaar! Nu kunnen we ons project bekijken in de browser
+
+Ga naar http://localhost:8080/
+En je zou het installatievenster van WordPress moeten zien:
+
+<img width="1435" alt="Screenshot 2025-05-23 at 18 50 20" src="https://github.com/user-attachments/assets/a2b0cc98-7dd0-459f-8d89-45b0a5c73bca" />
+
+## Kortom met Docker Compose kun je meerdere images tegelijk gebruiken en eenvoudig samen laten werken binnen één project. Zonder Docker Compose zou je elke container los moeten starten en handmatig met elkaar verbinden.
+
+## Docker Compose maakt het makkelijk, snel en overzichtelijk!
