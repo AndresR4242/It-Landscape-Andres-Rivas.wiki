@@ -118,3 +118,9 @@ We gaan een contactformulier toevoegen met behulp van de populaire plugin **WPFo
 
 ![Screenshot 2025-05-27 at 00 33 23](https://github.com/user-attachments/assets/8a372860-8fd6-410f-892a-eaa80668f76e)
 
+# Dat waren alle stappen om een pagina te bewerken en plugins toe te voegen. Nu wil ik je laten zien hoe mijn volledige CV-website eruitziet.
+
+
+https://github.com/user-attachments/assets/298cc364-1f48-4576-81b4-b137e67b49a3
+
+
