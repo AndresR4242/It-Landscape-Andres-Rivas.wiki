@@ -191,4 +191,77 @@ Je ziet nu dat het document correct is opgeslagen in je database.
 #  Volgende stap: documenten toevoegen via de terminal.
 
 
+### Stap 1 – Open de MongoDB-shell in de container.
+
+Gebruik het volgende commando om toegang te krijgen tot de MongoDB-shell binnen de container:
+
+**docker exec -it mongo-server mongosh**
+
+<img width="1196" alt="Screenshot 2025-05-28 at 00 19 53" src="https://github.com/user-attachments/assets/69d769f4-3663-4e3a-a4b1-e46f49a37619" />
+
+### Stap 2 – Show alle databases.
+
+Als je al binnen bent, kun je met dit commando een lijst zien van alle beschikbare databases:
+
+**Show dbs**
+
+
+
+<img width="218" alt="Screenshot 2025-05-28 at 00 20 29" src="https://github.com/user-attachments/assets/f0225ea9-5905-49ab-9052-8f05b4839c3a" />
+
+Hier zien we elke database die er zijn.Je ziet hier ook de database die we eerder via mongo-express hebben aangemaakt: **mongoAndresdb**.
+
+### Stap 3 – Selecteer de juiste database.
+
+Gebruik het volgende commando om over te schakelen naar jouw database:
+
+**use mongoAndresdb**
+
+Daarna kun je alle collections in deze database bekijken met: 
+
+**show collections**
+
+Om de inhoud van de sports collection te bekijken:
+
+**db.sports.find()**
+
+<img width="357" alt="Screenshot 2025-05-28 at 00 21 56" src="https://github.com/user-attachments/assets/3095cd75-a57c-4a92-90ff-83c6f266cae3" />
+
+
+Hier zijn alle documents die gemaakt zijn binnen de **sports** collection. 
+
+### Stap 4 – Voeg een nieuw document toe
+
+**db.sports.insertOne({
+  name: "Basketball",
+  time: 40
+})
+**
+
+
+<img width="376" alt="Screenshot 2025-05-28 at 00 24 33" src="https://github.com/user-attachments/assets/2f3ad027-2291-4b17-8f82-76a39845e995" />
+
+
+### Stap 5 – Controleer of het document is toegevoegd.
+
+**db.sports.find()**
+
+<img width="363" alt="Screenshot 2025-05-28 at 00 24 44" src="https://github.com/user-attachments/assets/2a82262f-f7ef-406b-b042-7c7c341721e1" />
+
+Zoals je ziet, is het document correct toegevoegd aan de collection
+
+### Stap 6 – Controleer via mongo-express.
+
+Open de webinterface van mongo-express op:
+
+http://localhost:8081/
+
+En bekijk de collectie sports. Je ziet dat het document ook daar is toegevoegd.
+
+<img width="1216" alt="Screenshot 2025-05-28 at 00 25 04" src="https://github.com/user-attachments/assets/84536882-f7f3-4afd-a7d0-53c4e7060b0d" />
+
+
+### Samenvatting: We hebben met succes een document toegevoegd via de terminal en bevestigd dat het ook zichtbaar is via de grafische interface van mongo-express. Zo leer je zowel de command-line als visuele manier van werken met MongoDB.
+
+
 
