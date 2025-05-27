@@ -16,3 +16,12 @@ Om MongoDB goed te begrijpen, is het belangrijk om eerst het verschil te kennen 
 
 
  Daardoor zijn NoSQL-databases flexibeler en sneller in het beheren van dynamische of ongestructureerde data.
+
+## Use cases 
+
+Via de officiële website van MongoDB (https://www.mongodb.com/solutions/use-cases) kun je ontdekken waar MongoDB wordt toegepast. Hier bekijken we enkele bedrijven die MongoDB in de praktijk gebruiken:
+
+* **MongoDB in e-commerce**: veel online retailers gebruiken MongoDB om productcatalogi, klantprofielen en transactiegeschiedenissen te beheren, dankzij het flexibele schema.
+* **eBay**: gebruikt MongoDB om miljarden records op te slaan, waaronder productvermeldingen, gebruikersprofielen en transactiegegevens.
+* **Uber**: gebruikt MongoDB voor realtime verwerking van ritgegevens, locaties en gebruikersinteracties.
+* **LinkedIn**: gebruikt MongoDB voor het verwerken van enorme hoeveelheden door gebruikers gegenereerde inhoud en het onderhouden van een naadloze gebruikerservaring.
