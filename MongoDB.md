@@ -25,3 +25,7 @@ Via de officiële website van MongoDB (https://www.mongodb.com/solutions/use-cas
 * **eBay**: gebruikt MongoDB om miljarden records op te slaan, waaronder productvermeldingen, gebruikersprofielen en transactiegegevens.
 * **Uber**: gebruikt MongoDB voor realtime verwerking van ritgegevens, locaties en gebruikersinteracties.
 * **LinkedIn**: gebruikt MongoDB voor het verwerken van enorme hoeveelheden door gebruikers gegenereerde inhoud en het onderhouden van een naadloze gebruikerservaring.
+
+## MongoDB-project opstarten met Docker
+
+Nu gaan we stap voor stap een MongoDB-project opzetten met behulp van Docker
