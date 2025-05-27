@@ -137,40 +137,58 @@ Om onze omgeving netjes af te sluiten, gebruiken we:
 
 Onze databaseomgeving draait correct en we hebben enkele nuttige commando’s geleerd om containers en images te beheren.
 
-## Nu gaan we aan de slag met de database
+## Nu gaan we aan de slag met de database.
 
-In de volgende stap gaan we data toevoegen aan MongoDB. We kunnen dit doen via de terminal, via scripts, of via de beheersinterface van mongo-express.
+In de volgende stap gaan we data toevoegen aan MongoDB. Dit kan op verschillende manieren:
 
-We gaan eerst met mongo-express doen. 
+* via de terminal (Mongo shell).
+* via scripts.
+* via de beheersinterface van mongo-express.
 
-1 Stap gaan we naar de port http://localhost:8081/  dat we ingesteld hebben. 
+
+We beginnen met mongo-express.
+
+## Stap 1 – Bezoek de mongo-express interface
+
+Ga naar de browser en open de URL: http://localhost:8081/
+
 
 <img width="1438" alt="Screenshot 2025-05-27 at 23 31 22" src="https://github.com/user-attachments/assets/0977e3fc-6f91-4a2e-83b9-7e86ad33aa54" />
 
-2 Stap gaan we een database maken en we gaan een naam aangeven : mongoAndresdb bijvoorbeeld.
+## Stap 2 – Maak een nieuwe database aan.
+
+Klik op “Create Database” en geef de database een naam, bijvoorbeeld:
+**mongoAndresdb**.
 
 <img width="1173" alt="Screenshot 2025-05-27 at 23 33 44" src="https://github.com/user-attachments/assets/26022491-b7fa-41bf-8af4-c68358883c4e" />
 
-De nieuwe database is al gemaakt , nu gaan we een collection maken. 
+## Stap 3 – Maak een collectie aan
+
+We maken een collectie aan met de naam: **sports**.
 
 <img width="1196" alt="Screenshot 2025-05-27 at 23 35 17" src="https://github.com/user-attachments/assets/25816789-6ac2-459b-a770-4a2bfd2c9d82" />
 
-3 Stap we maken een collection van sports aan.
 
 <img width="1205" alt="Screenshot 2025-05-27 at 23 37 28" src="https://github.com/user-attachments/assets/45187173-ebe6-4af4-89c2-90cf0d453a6e" />
 
 <img width="1296" alt="Screenshot 2025-05-27 at 23 38 57" src="https://github.com/user-attachments/assets/e1e1c83c-a397-420e-8265-325a699b5b77" />
 
-4 Stap Nu gaan we een document toevoegen in Json format anders krijg je een error. 
+## Stap 4 – Voeg een document toe in JSON-formaat.
+
+Klik op "New Document" en voeg een JSON-object toe, zoals:
 
 <img width="601" alt="Screenshot 2025-05-27 at 23 43 20" src="https://github.com/user-attachments/assets/d5e71e9a-2a8e-4119-b13e-06bdd3f90159" />
 
 
-## Nieuwe document is gemaakt in onze database 
+## Document succesvol toegevoegd.
+
+Je ziet nu dat het document correct is opgeslagen in je database.
 
 <img width="1237" alt="Screenshot 2025-05-27 at 23 43 58" src="https://github.com/user-attachments/assets/4b4f7b17-6252-49c5-89c9-dae5d40fa29f" />
 
 
 
-Nu gaan we via de terminal andere document toevoegen. 
+#  Volgende stap: documenten toevoegen via de terminal.
+
+
 
