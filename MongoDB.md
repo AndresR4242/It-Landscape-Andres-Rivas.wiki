@@ -29,3 +29,13 @@ Via de officiële website van MongoDB (https://www.mongodb.com/solutions/use-cas
 ## MongoDB-project opstarten met Docker
 
 Nu gaan we stap voor stap een MongoDB-project opzetten met behulp van Docker
+
+
+### Stap 1 - We maken een nieuwe folder aan.
+
+<img width="309" alt="Screenshot 2025-05-27 at 16 18 36" src="https://github.com/user-attachments/assets/a1570915-b8a8-47af-b725-bd6ee311f5ea" />
+
+
+### Stap 2 - We openen Visual Studio Code en binnen de nieuwe folder gaan we een docker-compose.yml file aanmaken.
+
+![Screenshot 2025-05-27 at 16 18 47](https://github.com/user-attachments/assets/ebb3cc49-3b87-4568-ad03-e6529ccf0106)
