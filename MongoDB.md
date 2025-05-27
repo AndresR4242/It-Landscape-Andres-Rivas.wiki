@@ -62,7 +62,7 @@ We gebruiken een Docker Compose-bestand om twee containers tegelijk op te starte
 
 ### Services
 
-**mongo-server**
+### **mongo-server**
 
 <img width="594" alt="Screenshot 2025-05-27 at 22 49 36" src="https://github.com/user-attachments/assets/e7e2694d-d6db-49b5-92a3-69d1f6c511ac" />
 
@@ -74,7 +74,7 @@ We gebruiken een Docker Compose-bestand om twee containers tegelijk op te starte
 * volumes: gebruikt een volume om data permanent op te slaan.
 * networks: verbindt deze container met een virtueel netwerk zodat hij met andere containers (zoals mongo-express) kan communiceren.
 
-**mongo-client** (de beheersoftware: mongo-express)
+### **mongo-client** (de beheersoftware: mongo-express)
 
 <img width="621" alt="Screenshot 2025-05-27 at 22 51 35" src="https://github.com/user-attachments/assets/d36ac365-227f-4fb0-a6d7-4f861033af36" />
 
@@ -85,3 +85,92 @@ We gebruiken een Docker Compose-bestand om twee containers tegelijk op te starte
 * environment: stelt omgevingsvariabelen in om te verbinden met de MongoDB-server.
 * ports: maakt de webinterface toegankelijk via localhost:8081.
 * networks: zit op hetzelfde netwerk als de server, zodat verbinding mogelijk is.
+
+
+
+### **Volumes**
+
+<img width="622" alt="Screenshot 2025-05-27 at 22 53 03" src="https://github.com/user-attachments/assets/b4613a4d-00fc-4c2d-8e09-0e909b23b430" />
+
+Hiermee slaan we de MongoDB-data persistent op. Zelfs als de container wordt verwijderd, blijft de data bewaard op je systeem.
+
+### **Networks**
+
+<img width="832" alt="Screenshot 2025-05-27 at 22 54 36" src="https://github.com/user-attachments/assets/a24b4a6f-4e1e-4263-98a9-9d3fa6a9efcb" />
+
+We maken een apart virtueel netwerk aan waarin beide containers kunnen communiceren zonder tussenkomst van de buitenwereld.
+
+### **De configuratie is klaar – tijd om onze database op te starten**
+
+Nu de configuratie in het docker-compose.yml bestand volledig is ingesteld en uitgelegd, kunnen we de containers starten en onze MongoDB-database in gebruik nemen.
+
+##  Het gebruik van de database 
+
+We starten onze MongoDB-database met het volgende commando:
+
+**docker compose up -d**
+
+<img width="1199" alt="Screenshot 2025-05-27 at 23 15 16" src="https://github.com/user-attachments/assets/c161929c-f3cb-4453-ad5c-d08cdb882639" />
+
+## Containers en images beheren
+
+We kunnen onze Docker-images en -containers bekijken via het Docker Dashboard of via de terminal met de volgende commando’s:
+
+
+ **docker images** 
+
+![Screenshot 2025-05-27 at 23 18 38](https://github.com/user-attachments/assets/304326dc-268d-4c0e-87c8-fc35d48be943)
+
+**docker containers ls**
+
+![Screenshot 2025-05-27 at 23 19 53](https://github.com/user-attachments/assets/c5a93af3-9f4b-4e28-9d7a-31428050e732)
+
+##  Containers stoppen
+
+Om onze omgeving netjes af te sluiten, gebruiken we:
+
+ **docker compose down** 
+
+<img width="1197" alt="Screenshot 2025-05-27 at 23 22 15" src="https://github.com/user-attachments/assets/0223cfe2-b50a-4dbf-bbe4-3f2f0f4fba85" />
+
+## Project succesvol gestart
+
+Onze databaseomgeving draait correct en we hebben enkele nuttige commando’s geleerd om containers en images te beheren.
+
+## Nu gaan we aan de slag met de database
+
+In de volgende stap gaan we data toevoegen aan MongoDB. We kunnen dit doen via de terminal, via scripts, of via de beheersinterface van mongo-express.
+
+We gaan eerst met mongo-express doen. 
+
+1 Stap gaan we naar de port http://localhost:8081/  dat we ingesteld hebben. 
+
+<img width="1438" alt="Screenshot 2025-05-27 at 23 31 22" src="https://github.com/user-attachments/assets/0977e3fc-6f91-4a2e-83b9-7e86ad33aa54" />
+
+2 Stap gaan we een database maken en we gaan een naam aangeven : mongoAndresdb bijvoorbeeld.
+
+<img width="1173" alt="Screenshot 2025-05-27 at 23 33 44" src="https://github.com/user-attachments/assets/26022491-b7fa-41bf-8af4-c68358883c4e" />
+
+De nieuwe database is al gemaakt , nu gaan we een collection maken. 
+
+<img width="1196" alt="Screenshot 2025-05-27 at 23 35 17" src="https://github.com/user-attachments/assets/25816789-6ac2-459b-a770-4a2bfd2c9d82" />
+
+3 Stap we maken een collection van sports aan.
+
+<img width="1205" alt="Screenshot 2025-05-27 at 23 37 28" src="https://github.com/user-attachments/assets/45187173-ebe6-4af4-89c2-90cf0d453a6e" />
+
+<img width="1296" alt="Screenshot 2025-05-27 at 23 38 57" src="https://github.com/user-attachments/assets/e1e1c83c-a397-420e-8265-325a699b5b77" />
+
+4 Stap Nu gaan we een document toevoegen in Json format anders krijg je een error. 
+
+<img width="601" alt="Screenshot 2025-05-27 at 23 43 20" src="https://github.com/user-attachments/assets/d5e71e9a-2a8e-4119-b13e-06bdd3f90159" />
+
+
+## Nieuwe document is gemaakt in onze database 
+
+<img width="1237" alt="Screenshot 2025-05-27 at 23 43 58" src="https://github.com/user-attachments/assets/4b4f7b17-6252-49c5-89c9-dae5d40fa29f" />
+
+
+
+Nu gaan we via de terminal andere document toevoegen. 
+
