@@ -135,8 +135,17 @@ We gaan terug naar onze configuratie en we gaan de wachtwoord die daar is , vera
 
 ![Screenshot 2025-05-30 at 00 21 29](https://github.com/user-attachments/assets/fec6d1f4-1077-4e12-8ac4-1bd8c8c2b053)
 
-
-
 ![Screenshot 2025-05-30 at 00 24 07](https://github.com/user-attachments/assets/fcac62d9-f619-40a1-bdea-59b8812f6762)
 
+Eerst configuratie toegevoegd. 
+
+### Stap 8 : Trigger aanpassen 
+
+Standaard stond in de configuratie dat de workflow alleen draait wanneer er iets gepusht wordt naar de release branch:
+
+![Screenshot 2025-05-30 at 00 24 07](https://github.com/user-attachments/assets/56583e63-f35a-4f72-8033-f4576af5f609)
+
+Maar in ons geval willen we de workflow uitvoeren bij elke wijziging die naar de repository wordt gepusht, ongeacht naar welke branch. Daarom passen we dit aan naar:
+
+![Screenshot 2025-05-30 at 00 42 48](https://github.com/user-attachments/assets/e4595a9c-0afe-4b27-9ced-76a31d04021b)
 
