@@ -64,7 +64,7 @@ We moeten ook een naam geven aan onze .yml bestaan : **image-publish.yml**
 ![Screenshot 2025-05-29 at 23 24 25](https://github.com/user-attachments/assets/13274fb7-5734-49d9-910e-7ce5a4d85d10)
 
 
-### Stap 4 , Configuratie aanpassen 
+### Stap 4: Configuratie aanpassen 
 
 Nu gaan we kleine aanpassingen doen aan die configuratie. 
 
@@ -72,4 +72,71 @@ Nu gaan we kleine aanpassingen doen aan die configuratie.
 2.  Trigger aanpassen.
 
 
-1. We voegen een wachtwoord of token toe via GitHub Secrets, zodat de workflow veilig kan inloggen op GitHub Packages. We gaan een token laten maken en daarna gaan we dat in een variable insteken : ** GHCR_PAT** .
+* We voegen een wachtwoord of token toe via GitHub Secrets, zodat de workflow veilig kan inloggen op GitHub Packages. We gaan een token laten maken en daarna gaan we dat in een variable insteken : ** GHCR_PAT** .
+
+Dit doen we in GitHub via:
+Settings > Secrets and variables > Actions 
+
+![Screenshot 2025-05-29 at 23 33 53](https://github.com/user-attachments/assets/5bef00b5-fbff-4d4a-94c0-92a6fa496d35)
+
+### Stap 5: Personal Access Token (PAT) aanmaken
+
+Ik heb al een token aangemaakt en we gaan die gebruiken, maar ik ga jullie eerst tonen hoe je er zelf eentje kan aanmaken en welke configuratie nodig is.
+
+Stap 1: Ga naar Developer Settings
+
+Ga naar je [GitHub Developer Settings](https://github.com/settings/tokens) en klik op "Generate new token (classic)".
+
+
+![Screenshot 2025-05-29 at 23 47 41](https://github.com/user-attachments/assets/1c7acb2a-9dd4-4ec7-9cf2-5a65718374e6)
+
+Stap 2: Geef de juiste machtigingen
+
+Hier bepaal je wat jouw token mag doen. Voor onze workflow hebben we drie specifieke rechten nodig:
+
+**1. repo**
+
+   Als je repository privé is, moet je deze machtiging geven zodat GitHub Actions de code kan klonen en ermee kan werken.
+
+**2. write:packages**
+
+   Nodig om Docker-images te kunnen pushen naar GitHub Packages.
+   Hiermee kan jouw workflow een Docker-image uploaden naar de container registry (ghcr.io).
+
+**3. read:packages**
+
+   Nodig om packages op te halen, bijvoorbeeld tijdens het testen of bij het gebruik in een andere stap of project.
+
+![Screenshot 2025-05-29 at 23 49 18](https://github.com/user-attachments/assets/0e4c83e4-ea19-4979-ba08-05a95bfdc60b)
+
+Daarna moet je boveraan een note toevoegen. Dit is gewoon een naam zodat je later weet waarvoor je deze token hebt aangemaakt.
+
+Klik daarna op "Generate token".
+
+### Opmerking
+
+Geef je token altijd de minimaal nodige rechten. Dit is veiliger en voorkomt onbedoelde toegang tot gevoelige delen van je account of repositories.
+
+### Stap 6: GitHub Secret Variable aanmaken
+
+Nu we onze Personal Access Token (PAT) hebben, gaan we deze toevoegen als een geheime variabele in onze repository.
+
+![Screenshot 2025-05-30 at 00 15 11](https://github.com/user-attachments/assets/88919f97-f101-4b23-ab60-a2ef31f499f3)
+
+Je plakt de token daar en je maakt de variabele aan.
+
+Op deze manier kun je een Personal Access Token (PAT) veilig aanmaken en in een GitHub secret variabele steken.
+
+We hebben de variabele nu aangemaakt en we gaan deze gebruiken in onze configuratie van de GitHub Action.
+
+### Stap 7 : Secret variable in de configuratie instellen. 
+
+We gaan terug naar onze configuratie en we gaan de wachtwoord die daar is , veranderen door de variable.
+
+![Screenshot 2025-05-30 at 00 21 29](https://github.com/user-attachments/assets/fec6d1f4-1077-4e12-8ac4-1bd8c8c2b053)
+
+
+
+![Screenshot 2025-05-30 at 00 24 07](https://github.com/user-attachments/assets/fcac62d9-f619-40a1-bdea-59b8812f6762)
+
+
