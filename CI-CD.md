@@ -215,4 +215,20 @@ We zien ook de recent getagde image-versies. Dat toont ons de laatste updates va
 
 ![Screenshot 2025-05-30 at 15 36 05](https://github.com/user-attachments/assets/195b69e1-c94f-4938-b6ca-dbbf94f7e180)
 
+###  Einde
 
+Onze CI/CD-pipeline werkt! Elke codewijziging zorgt automatisch voor een nieuwe image. Klaar voor verdere automatisatie of zelfs deployment! 
+
+# Samenvatting
+
+We hebben een GitHub Action opgezet die automatisch een Docker-image bouwt en publiceert naar GitHub Packages telkens er iets verandert in onze code. Dit is een voorbeeld van Continuous Delivery.
+
+We hebben:
+
+* Een workflow gemaakt met een .yml-bestand.
+* Een Personal Access Token (PAT) toegevoegd als secret.
+* Gezien hoe elke push automatisch een nieuwe image aanmaakt.
+
+
+# Belang
+Automatisch bouwen en publiceren maakt je workflow sneller, veiliger en betrouwbaarder — minder handmatig werk, meer focus op je code.
