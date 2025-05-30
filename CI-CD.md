@@ -149,3 +149,70 @@ Maar in ons geval willen we de workflow uitvoeren bij elke wijziging die naar de
 
 ![Screenshot 2025-05-30 at 00 42 48](https://github.com/user-attachments/assets/e4595a9c-0afe-4b27-9ced-76a31d04021b)
 
+### Stap 9 : Commit van de Action
+
+Na deze aanpassing kunnen we onze Action committen.
+
+![Screenshot 2025-05-30 at 15 08 23](https://github.com/user-attachments/assets/c9a541af-a71b-48d6-8126-1d42f70ca4c5)
+
+![Screenshot 2025-05-30 at 15 08 34](https://github.com/user-attachments/assets/df1afc88-ce64-4dc0-a50a-bbf82fcd1369)
+
+
+Als we nu naar All workflows gaan, zien we dat de workflow die we net hebben gemaakt aan het uitvoeren is.
+![Screenshot 2025-05-30 at 15 09 41](https://github.com/user-attachments/assets/0bf4bd88-c327-4649-bb8d-1bad2fa2ec29)
+
+
+Als we daar klikken, krijgen we meer details te zien over wat er precies gebeurt.
+![Screenshot 2025-05-30 at 15 10 10](https://github.com/user-attachments/assets/41093ff1-a52f-41bc-8e4b-5f77745a6e3a)
+
+![Screenshot 2025-05-30 at 15 10 52](https://github.com/user-attachments/assets/092b5c07-07a5-40df-bce0-0a2c772f5f80)
+We kunnen nu zien dat de job succesvol is uitgevoerd.
+
+
+### Stap 10: Controleren of alles werkt.
+
+Nu gaan we controleren of alles goed werkt.
+We doen een commit in ons project, en controleren of er automatisch een nieuwe package/image wordt aangemaakt in GitHub Packages.
+
+### Stap 11: Iets aanpassen in onze code.
+
+We gaan nu een kleine wijziging maken in onze code.
+
+![Screenshot 2025-05-30 at 15 20 24](https://github.com/user-attachments/assets/3ce40cdb-0438-44c8-85eb-bb218a65655c)
+
+![Screenshot 2025-05-30 at 15 22 29](https://github.com/user-attachments/assets/a3756546-0b9f-4cff-91d7-79d41866cc39)
+
+Na de wijziging pushen we dit naar de main branch.
+
+### Stap 12: Automatisch starten van de GitHub Action.
+
+Zodra we de push doen, start onze GitHub Action automatisch.
+We zien dat beide commits succesvol gepusht zijn: één voor het toevoegen van de Action, en één voor het aanpassen van de tekst.
+
+![Screenshot 2025-05-30 at 15 24 42](https://github.com/user-attachments/assets/a402da39-f79c-45d5-bbbe-6f5154e1fc49)
+
+### Stap 13: Workflow in actie
+
+GitHub Actions is nu gestart en voert automatisch de job uit:
+
+![Screenshot 2025-05-30 at 15 25 11](https://github.com/user-attachments/assets/8f12f078-ef40-469f-a1a6-8462d9caa5d0)
+
+
+De workflow is succesvol uitgevoerd: 
+
+![Screenshot 2025-05-30 at 15 25 42](https://github.com/user-attachments/assets/1f16447e-fd45-4d40-9c01-7311b6b210b6)
+
+### Stap 14: Nieuwe Docker image bekijken.
+
+Als we naar onze GitHub Packages pagina gaan, zien we dat een nieuwe Docker image automatisch werd aangemaakt. Dat betekent dat ons project nu via Docker kan worden opgestart.
+
+
+![Screenshot 2025-05-30 at 15 34 01](https://github.com/user-attachments/assets/5714d4c3-93d0-4949-bbcd-b9e92cd13363)
+
+### Stap 15: Tagged versies bekijken.
+
+We zien ook de recent getagde image-versies. Dat toont ons de laatste updates van ons project.
+
+![Screenshot 2025-05-30 at 15 36 05](https://github.com/user-attachments/assets/195b69e1-c94f-4938-b6ca-dbbf94f7e180)
+
+
