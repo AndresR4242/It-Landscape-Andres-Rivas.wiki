@@ -232,9 +232,3 @@ We hebben:
 
 # Belang
 Automatisch bouwen en publiceren maakt je workflow sneller, veiliger en betrouwbaarder — minder handmatig werk, meer focus op je code.
-
-# Reflectie
-
-Tijdens het maken van deze documentatie heb ik veel geleerd. Door alles stap voor stap te beschrijven, kon ik de werking van GitHub Actions en Docker-images beter begrijpen. Het dwong me om echt te verdiepen in wat er gebeurt bij elke stap van het proces.
-
-Ik ben blij met deze manier van werken, omdat het mij hielp om concepten toe te passen die ik eerder onduidelijk vond. Ik voelde dat ik echt nieuwe dingen heb geleerd die ik voordien niet kende. Het geeft mij meer vertrouwen om deze tools later zelfstandig te gebruiken.
