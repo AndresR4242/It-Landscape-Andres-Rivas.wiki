@@ -4,9 +4,9 @@ Als je bijvoorbeeld een applicatie maakt, moet je normaal gesproken allerlei sof
 
 Met Docker wordt je hele project verpakt in een soort doosje (container), waardoor je het gemakkelijk kunt delen en overal op dezelfde manier kunt draaien.
 
-Als je in een team werkt, is Docker een van de meest handige manieren om samen te werken.
-Stel je voor: jij werkt op een Mac (die gebaseerd is op Linux) en je collega werkt op Windows.
-Zonder Docker zouden jullie elke keer alle software en instellingen handmatig opnieuw moeten installeren wanneer jullie het project openen. Dat kost veel tijd en is foutgevoelig.
+Wanneer je in een team werkt, is Docker een van de meest handige tools om efficiënt samen te werken.
+Stel je voor: jij werkt op een Mac (gebaseerd op Linux) en je collega op Windows.
+Zonder Docker zouden jullie telkens opnieuw alle software en instellingen handmatig moeten installeren om het project te kunnen draaien. Dat kost niet alleen veel tijd, maar vergroot ook de kans op fouten.
 
 Met Docker hoef je alleen maar één commando uit te voeren, bijvoorbeeld:
 
