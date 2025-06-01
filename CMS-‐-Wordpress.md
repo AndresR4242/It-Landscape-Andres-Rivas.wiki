@@ -21,6 +21,8 @@ Ik heb gekozen voor WordPress als CMS voor de volgende redenen:
 * Usain Bolt – Zijn persoonlijke website draait ook op WordPress.
 
 
+Via de link https://wordpress.org/showcase/ vind je websites die gemaakt zijn met Wordpress.
+
 # WordPress CV-website
 
 We hebben eerder stap voor stap de installatie van Docker behandeld, inclusief een voorbeeld waarin we Docker Compose gebruiken om een eenvoudige WordPress-omgeving op te zetten — zoals beschreven in de laatste stap van de "Welcome to Docker" documentatie.
