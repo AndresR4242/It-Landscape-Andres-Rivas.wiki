@@ -133,9 +133,9 @@ Zonder container blijft de image alleen een sjabloon. De container maakt de imag
 
 Kortom zijn containers dus even belangrijk als images. zonder container werkt er niets.
 
-* ## Images.
-* ## Containers.
-* ## Dockerfile.
+ ## ✔️Images.
+ ## ✔️Containers.
+ ## ✔️Dockerfile.
 
 
 # Dockercompose 
