@@ -20,7 +20,7 @@ En binnen enkele minuten werkt het project op elke computer hetzelfde — zonder
 Maar voordat we meer commando’s leren, gaan we eerst Docker Desktop installeren — zonder dat kunnen we niets doen.
 De makkelijkste manier om te beginnen is door naar de officiële website van Docker te gaan:
 
-👉 https://docs.docker.com/desktop/
+ https://docs.docker.com/desktop/
 
 Op die pagina vind je alle informatie die je nodig hebt, en kun je de juiste versie van Docker Desktop downloaden voor jouw besturingssysteem (Windows, Mac of Linux).
 
@@ -133,9 +133,9 @@ Zonder container blijft de image alleen een sjabloon. De container maakt de imag
 
 Kortom zijn containers dus even belangrijk als images. zonder container werkt er niets.
 
-## ✅Images.
-## ✅Containers.
-## ✅Dockerfile.
+* ## Images.
+* ## Containers.
+* ## Dockerfile.
 
 
 # Dockercompose 
@@ -144,10 +144,10 @@ Tot nu toe hebben we geleerd wat images, containers en de Dockerfile zijn. Maar 
 
 Dat is waar Docker Compose van pas komt.
 
-## 🔍 Wat is Docker Compose?
+##  Wat is Docker Compose?
 Docker Compose is een tool waarmee je meerdere containers (gebaseerd op verschillende images) samen kunt opstarten en beheren via één enkel configuratiebestand: docker-compose.yml.
 
-## 🛠️ Waarom gebruiken we Docker Compose?
+##  Waarom gebruiken we Docker Compose?
 
 Sommige applicaties bestaan uit meerdere onderdelen. Denk aan:
 
@@ -158,7 +158,7 @@ In plaats van al deze containers één voor één te starten met docker run, kun
 **
 
 
-## 🧠 Kort samengevat:
+##  Kort samengevat:
 Docker Compose = 1 tool om meerdere containers (services) tegelijk te beheren.
 
 ## Voorbeeld van implementatie van docker compose :
